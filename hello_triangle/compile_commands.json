@@ -1,0 +1,16 @@
+[
+  {
+    "file": "CreateWindow.cpp",
+    "arguments": [
+      "/usr/bin/g++",
+      "-std=c++11",
+      "-Iinclude",
+      "-c",
+      "CreateWindow.cpp",
+      "-o",
+      "CreateWindow.o"
+    ],
+    "directory": "/home/ronaspe42/Tutorial/OPENGL/create_window",
+    "output": "CreateWindow.o"
+  }
+]
